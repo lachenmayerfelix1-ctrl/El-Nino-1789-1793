@@ -26,6 +26,10 @@ The R script includes:
 
 ## References
 
+Climate Events. (n.d.). The Great El Niño of 1789–1793.
+Retrieved December 8, 2026, from
+https://climate.events/features/great-el-nino-1789-1793/
+
 Grove, R. H. (1998). Global impact of the 1789-93
 El Niño. Nature, 393, 318-319.
 https://doi.org/10.1038/30636
@@ -39,7 +43,4 @@ paleo-reanalysis of the modern era 1421 to 2008.
 Scientific Data, 11.
 https://doi.org/10.1038/s41597-023-02733-8
 
-Climate Events. (n.d.). The Great El Niño of 1789–1793.
-Retrieved December 8, 2026, from
-https://climate.events/features/great-el-nino-1789-1793/
 
